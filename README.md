@@ -53,3 +53,21 @@ H2 uses temporary in-memory data, so it resets when the application stops.
 - The UI labels marks 35+ as Pass and 75+ as Distinction.
 - The `spring.jpa.hibernate.ddl-auto=update` setting creates/updates the table automatically. The SQL file is included for manual setup and sample data.
 - Bootstrap is loaded from jsDelivr CDN, so the browser needs internet access for Bootstrap styling.
+
+
+
+
+
+
+
+
+
+
+
+
+out put link : 
+<img width="1906" height="798" alt="Screenshot 2026-11-30 000250" src="https://github.com/user-attachments/assets/b1f02bb5-ad44-4b9d-bf1e-a252e148ceb1" />
+
+
+local host link :  http://localhost:8080/
+
