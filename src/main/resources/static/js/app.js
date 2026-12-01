@@ -44,7 +44,14 @@ $('markForm').addEventListener('submit', async e => {
   e.preventDefault();
   const id = $('studentId').value;
   const payload = {studentName:$('studentName').value.trim(),subject:$('subject').value.trim(),marks:Number($('marks').value),examDate:$('examDate').value};
-  if (!payload.studentName || !payload.subject || !payload.examDate || !Number.isInteger(payload.marks) || payload.marks<0 || payload.marks>100) return notify('Enter valid details. Marks must be between 0 and 100.');
+  // Accept letters and normal name separators; reject digits and other symbols.
+  const studentNamePattern = /^[\p{L}]+(?:[ .'-][\p{L}]+)*$/u;
+  if (!payload.studentName) return notify('Student name is required.');
+  if (!studentNamePattern.test(payload.studentName)) {
+    $('studentName').focus();
+    return notify('Invalid student name. Use letters only; numbers are not allowed (example: Kavita Kirikiri).');
+  }
+  if (!payload.subject || !payload.examDate || !Number.isInteger(payload.marks) || payload.marks<0 || payload.marks>100) return notify('Enter valid details. Marks must be between 0 and 100.');
   try {
     await request(id ? `${API}/${id}` : API, {method:id?'PUT':'POST',body:JSON.stringify(payload)});
     notify(id?'Student record updated successfully.':'Student record added successfully.'); resetForm(); await loadAll();

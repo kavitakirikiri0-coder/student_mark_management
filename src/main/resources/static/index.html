@@ -21,7 +21,10 @@
       <section class="panel" id="formPanel"><div class="panel-heading"><h5 id="formTitle">Add Student Marks</h5><span class="heading-icon">＋</span></div>
         <form id="markForm" class="p-4">
           <input type="hidden" id="studentId">
-          <div class="mb-3"><label class="form-label" for="studentName">Student Name</label><input class="form-control" id="studentName" maxlength="100" placeholder="e.g., Kavita Kirikiri" required></div>
+          <div class="mb-3"><label class="form-label" for="studentName">Student Name</label><input class="form-control" id="studentName" type="text" maxlength="100"
+            pattern="[A-Za-zÀ-ÖØ-öø-ÿ]+([ .'-][A-Za-zÀ-ÖØ-öø-ÿ]+)*"
+            title="Use letters only. Numbers are not allowed."
+            placeholder="e.g., Kavita Kirikiri" required></div>
           <div class="mb-3"><label class="form-label" for="subject">Subject</label><input class="form-control" id="subject" maxlength="50" placeholder="e.g., Java Programming" required></div>
           <div class="mb-3"><label class="form-label" for="marks">Marks (0–100)</label><input class="form-control" id="marks" type="number" min="0" max="100" placeholder="Enter marks" required></div>
           <div class="mb-4"><label class="form-label" for="examDate">Exam Date</label><input class="form-control" id="examDate" type="date" required></div>
