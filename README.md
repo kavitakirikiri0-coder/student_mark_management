@@ -71,3 +71,7 @@ out put link :
 
 local host link :  http://localhost:8080/
 
+
+
+Deployment cloud link :  studentmarkmanagement-production-8b201521.up.railway.app
+
