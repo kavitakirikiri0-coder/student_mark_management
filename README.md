@@ -73,5 +73,8 @@ local host link :  http://localhost:8080/
 
 
 
-Deployment cloud link : studentmarkmanagement-production-8b201521.up.railway.app
+## Live Deployment
 
+🚀 Student Mark Management System
+
+[Click here to view the Live Project](https://studentmarkmanagement-production-8b201521.up.railway.app)
